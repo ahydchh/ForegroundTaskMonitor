@@ -1,0 +1,7 @@
+Monitor the task with these settings:
+task_type=training
+interval=900
+stop_when=training_finished
+allowed_actions=inspect_logs,inspect_tmux,inspect_processes,restart_tmux,repair_environment_isolated
+success_checks=checkpoint_present
+failure_policy=isolated_only
